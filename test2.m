@@ -2,8 +2,8 @@ clear all
 close all
 %% 1. Load Data
 if ~exist('logData', 'var')
-    if exist('./SystemIdentifieringsdata Targa 31/SiMätning-0000.mat', 'file')
-        load('./SystemIdentifieringsdata Targa 31/SiMätning-0000.mat');
+    if exist('../SystemIdentifieringsdata Targa 31/SiMätning-0000.mat', 'file')
+        load('../SystemIdentifieringsdata Targa 31/SiMätning-0000.mat');
     else
         error('Data file not found. Check path.');
     end
